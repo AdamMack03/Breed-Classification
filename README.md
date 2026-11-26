@@ -52,5 +52,3 @@ Potential areas for further exploration include:
 - Applying data augmentation techniques.
 - Comparing model performance across different breeds.
 - Investigating misclassified images and class-level performance.
-
-[GitHub Repository](https://github.com/AdamMack03/Breed-Classification)
